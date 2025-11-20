@@ -1,0 +1,134 @@
+/* ここから下に記載していく */
+
+/* ！！！！！！！！！！要修正！！！！！！！！！！！！！！！ */
+/* background一括指定 */
+body{
+    /* background:#888; */
+}
+
+.background {
+    position: relative;
+    background-color: black;
+    padding: 100px;
+    font-family: Hiragino Maru Gothic ProN W4;
+    color: whitesmoke;
+}
+
+
+.game_area {
+display: flex;
+justify-content:space-around; 
+width: 75%;
+position: absolute;
+top: 200px;
+left: 100px;
+/* background-color: blue; */
+}
+
+/* 中央揃えになる */
+/* #container {
+    margin: 0 auto;
+    position: absolute;
+} */
+
+.intro {
+font-size: 30px;
+font-style: normal;
+/* position: absolute; */
+background-color: rgb(0, 0, 0,0.3);
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+
+.Comment{
+    font-size: 10px;
+}
+
+#container {
+font-size: 30px;
+font-style: normal;
+/* position: absolute; */
+background-color: rgb(0, 0, 0,0.3);
+
+}
+
+.result {
+font-size: 30px;
+font-style: normal;
+/* position: absolute; */
+background-color: rgb(0,0,0,0.3);
+}
+
+.Jedi_image {
+width: 300px;
+
+}
+
+.Comment {
+font-size: 15px;
+font-style: normal;  
+}
+
+.title_name {
+margin: 0 auto;
+text-align: center;
+}
+
+.SETSUMEI {
+    font-size: 15px;
+    text-align: center;
+}
+
+
+/* おしゃれな数字 */
+.number-07 {
+  position: relative;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 64px;
+  color: #333;
+  font-weight: 400;
+  line-height: 1;
+  display: block;
+  box-sizing: border-box;
+  text-align: center; 
+  margin-inline: auto;
+  width: fit-content;
+  background-color: rgb(0,0,0,0.3);/*背景と同じ色に変更してください*/
+}
+
+.number-07::before {
+  content:'';
+  position: absolute;
+  top: -4px;
+  left: -24px;
+  width: 70px;
+  height: 70px;
+  display: inline-block;
+  rotate: 45deg;
+  border: solid 1px white;
+  z-index: -999;
+}
+
+.box17{
+    margin:2em 0;
+    position: relative;
+    padding: 0.5em 1.5em;
+    border-top: solid 2px white;
+    border-bottom: solid 2px white;
+}
+.box17:before, .box17:after{
+    content: '';
+    position: absolute;
+    top: -10px;
+    width: 2px;
+    height: -webkit-calc(100% + 20px);
+    height: calc(100% + 20px);
+    background-color:white;
+}
+.box17:before {left: 10px;}
+.box17:after {right: 10px;}
+.box17 p {
+    margin: 0; 
+    padding: 0;
+}

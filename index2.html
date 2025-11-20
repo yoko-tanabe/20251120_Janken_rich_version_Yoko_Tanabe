@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<!-- 最初の設定は終わっています　必要な方は触ってください -->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>テトリスアプリ</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<!-- 最初の設定は終わっています　必要な方は触ってください -->
+
+<!-- onload属性はWebページの読み込みに応じてなんらかの処理が実行される。実行内容は  jsにて定義 -->
+<!-- <body onload="drawPlayScreen()"> //こっちでもできた -->
+<body onload="init()">
+  <!-- この中に記述していく -->
+  <!-- ここから下にコードを書く -->
+  
+   <div class="background">
+    <img src="./img/Corusant.jpeg" alt="">
+    
+    <div class="game_area">
+      <div class="intro">
+
+        <div class="title_name">
+          <span class="number-07">1.</span>Jediを選ぶ
+        </div>
+
+        <div class="Comment, box17">
+          マスター、今日は誰が戦いに行きましょうか？
+        </div>
+
+        <div class="select_button">
+          <button id="jedi_button">SELECT</button>     
+        </div>
+      
+
+        <div class="Charactor_images">
+        <img src="./img/Corusant2.jpeg" alt="" class="Jedi_image">
+        </div>
+      </div>
+
+
+
+
+      <div id="container">
+        <div class="title_name">
+        2. 対戦をする
+        </div>
+
+        <canvas id="canvas"></canvas>
+        <button id="re_start_button">Re TRY😃!!</button>
+        <button id="start_button">START</button>
+        <!-- <button id="pose_button">POSE</button> -->
+      </div>
+
+      <div class="result">
+        <div class="title_name">
+          3.現在のスコア
+        </div>
+
+        <div class="Value">
+          Value
+        </div>
+
+        <div class="bar">
+        <progress id="progress_bar" value="0" max="1000">0%</progress>
+        </div>
+
+        <div class="SETSUMEI">
+          Scoreが1000以上になると、ボーナスで一番下の行が消えます
+        </div>
+
+
+      </div>
+
+    </div>  
+  </div>
+    <!-- ここから上にコードを書く -->
+    <!-- この中に記述していく -->
+
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="js/intro.js"></script>
+    <script src="js/main2.js"></script>
+</body>
+
+</html>
